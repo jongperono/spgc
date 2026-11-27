@@ -1,0 +1,7 @@
+<svg width="152" height="152" viewBox="0 0 152 152" xmlns="http://www.w3.org/2000/svg">
+  <rect width="152" height="152" fill="#166534"/>
+  <circle cx="76" cy="76" r="50.666666666666664" fill="#ffffff" opacity="0.2"/>
+  <path d="M 57 76 Q 76 50.66666666666667, 95 76" stroke="#ffffff" stroke-width="3.8" fill="none"/>
+  <circle cx="76" cy="57" r="7.6" fill="#ffffff"/>
+  <text x="50%" y="75%" font-family="Arial, sans-serif" font-size="19" font-weight="bold" fill="#ffffff" text-anchor="middle">SPGC</text>
+</svg>
